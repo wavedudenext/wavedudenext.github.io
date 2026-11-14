@@ -1,0 +1,12 @@
+# Visual Studio / build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Claude Code local permissions
+.claude/settings.local.json
+
+desktop.ini
